@@ -1,8 +1,3 @@
-
-// ==========================================
-// JAVASCRIPT OBJECTS — 25 PRACTICE QUESTIONS
-// ==========================================
-
 // 1. Student Object
 const student1 = {
     name: "Ali",
@@ -308,7 +303,3 @@ student13.university = "Jamhuriya University";
 const updatedJSON = JSON.stringify(student13);
 
 console.log(updatedJSON);
-
-// ==========================================
-// END OF 25 PRACTICE QUESTIONS
-// ==========================================
